@@ -1,46 +1,7 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-*$py.class
-
-# Jupyter Notebook
-.ipynb_checkpoints
-scratch.ipynb
-
-# Distribution / packaging
-.Python
-build/
-dist/
-downloads/
-var/
-wheels/
-share/python-wheels/
-
-# VSCode
-.vscode/
-
-# PyCharm
-.idea/
-
-# Scratch / development / old / and other temporary files
-*scratch*
-*_dev*
-*_old*
-temp/
-tmp/
-*.tmp
-
-# Non-public config files
-deltaModel/conf/*
-!deltaModel/conf/config.yaml
-!deltaModel/conf/config.py
-!deltaModel/conf/hydra
-!deltaModel/conf/observations
-deltaModel/conf/observations/*
-!deltaModel/conf/observations/none.yaml
-
-# Other Directories
-archive/
-runs/
-results/
-validation/
+test/
+examples/output
+MFFormer/config/config_dataset_global_streamflow_4299_basins_not_used.py
+/examples/*
+*.pyc
+*.out
+*.sh
